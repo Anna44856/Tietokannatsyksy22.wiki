@@ -16,7 +16,8 @@ Jotta käyttäjä voi suorittaa paikalliseen tallennettuja, hänelle on annattav
 
 # PostgreSQL
 
-Kehitysympäristön tietokantapalvelimena on PostgreSQL server 14 ja sen asennuspaketin lataus tapahtuu osoitteesta:[https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+Kehitysympäristön tietokantapalvelimena on PostgreSQL server 14 ja sen asennuspaketin lataus tapahtuu osoitteesta:
+[https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 
 * Asennushakemisto: `C\Program Files\PostgresSQL\14`
 * Datahakemisto: `C\Program Files\PostgresSQL\14\data`

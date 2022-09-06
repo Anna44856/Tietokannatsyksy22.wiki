@@ -15,5 +15,8 @@ Konsolisovelluksen suunnittelu ja testaus | [https://github.com/Raision-seudun-k
 Jotta käyttäjä voi suorittaa paikalliseen tallennettuja, hänelle on annattava suoritusoikeus: `Set-ExecutionPolicy -ExecutionPolicyRemoteSigned`
 
 # PostgreSQL
-Asennushakemisto: `C\Program Files\PostgresSQL\14`
-Datahakemisto: `C\Program Files\PostgresSQL\14\data`
+* Asennushakemisto: `C\Program Files\PostgresSQL\14`
+* Datahakemisto: `C\Program Files\PostgresSQL\14\data`
+* Pääkäyttäjä: postgres, salasana: Q2werty
+* TCP-porttinumero: 5432
+* Maa-asetus: Finnish, Finland
